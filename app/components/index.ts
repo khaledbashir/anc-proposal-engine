@@ -5,11 +5,15 @@ import BaseNavbar from "./layout/BaseNavbar";
 import BaseFooter from "./layout/BaseFooter";
 
 /* =========================
-   * Invoice
+   * Invoice / Proposal
    ========================= */
 import InvoiceMain from "./invoice/InvoiceMain";
 import InvoiceForm from "./invoice/InvoiceForm";
 import InvoiceActions from "./invoice/InvoiceActions";
+
+import ProposalMain from "./invoice/ProposalMain";
+import ProposalForm from "./invoice/ProposalForm";
+import ProposalActions from "./invoice/ProposalActions";
 
 /* =========================
    * Invoice components
@@ -99,6 +103,9 @@ export {
     InvoiceMain,
     InvoiceForm,
     InvoiceActions,
+    ProposalMain,
+    ProposalForm,
+    ProposalActions,
     BillFromSection,
     BillToSection,
     InvoiceDetails,
